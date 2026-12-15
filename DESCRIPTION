@@ -97,7 +97,7 @@ Suggests:
 Remotes:
     CeresBarros/biomod2@dev_currentCeres,
     RNCan/BioSimClient_R,
-    PredictiveEcology/forestInputs@development,
+    FOR-CAST/forestInputs@development,
     PredictiveEcology/map@development,
     PredictiveEcology/pemisc@development,
     PredictiveEcology/reproducible@development,
